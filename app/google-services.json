@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "975665151020",
+    "project_id": "nammayantra-12d1c",
+    "storage_bucket": "nammayantra-12d1c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:975665151020:android:e1ee154c2cad3851ebe589",
+        "android_client_info": {
+          "package_name": "com.example.nammayantra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdZby-ZoNUrr182kr3ZXg8IPqoJnCAU68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
